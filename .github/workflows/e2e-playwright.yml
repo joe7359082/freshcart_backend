@@ -37,10 +37,10 @@ jobs:
 
     steps:
       - name: Checkout backend
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout compatible customer storefront
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: amasen02/freshcart-web
           ref: ${{ env.FRONTEND_SHA }}
